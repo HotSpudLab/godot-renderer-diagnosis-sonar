@@ -1,0 +1,154 @@
+S48-B3: redesigned scene, 2026-12-20. Godot 4.8 official, Windows RTX 2060 driver 621.01.
+Version 0.1.1. Main scene and project settings changed; diagnostic shaders unchanged.
+
+=== forward_plus ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_CONDITIONS { "major": 4, "minor": 8, "patch": 0, "hex": 264192, "status": "stable", "build": "official", "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34", "timestamp": 0, "string": "4.8-stable (official)" } renderer=forward_plus driver=d3d12 GPU=NVIDIA GeForce RTX 2060 API=12_0 viewport=(1280.0, 720.0) MSAA=2 OS=Windows 10.0.19045
+ENV fog=0.00600000005215 sky_affect=0.0 ambient=0.28000000119209 tonemap=2 light=0.93999999761581
+DEFAULTS branch=ON dangerous=OFF markers=7
+BASELINE 0
+CONTROL depth_off region=[P: (510, 394), S: (205, 104)] {"changed_pixels":0,"mae_rgb":0.0,"peak":0.0} save=0
+CONTROL depth_restored region=[P: (510, 394), S: (205, 104)] {"changed_pixels":0,"mae_rgb":0.0,"peak":0.0} save=0
+CONTROL glow_off region=[P: (345, 198), S: (135, 130)] {"changed_pixels":17342,"mae_rgb":27.0090608677209,"peak":225.000001788139} save=0
+CONTROL ssao_off region=[P: (440, 216), S: (110, 100)] {"changed_pixels":7837,"mae_rgb":1.75918188328093,"peak":14.9999991059303} save=0
+CONTROL decal_off region=[P: (365, 265), S: (90, 75)] {"changed_pixels":4135,"mae_rgb":6.51407415960674,"peak":101.000001579523} save=0
+CONTROL fog_off region=[P: (580, 155), S: (140, 137)] {"changed_pixels":17518,"mae_rgb":7.85149513772758,"peak":34.9999979138374} save=0
+CONTROL ambient_off region=[P: (580, 155), S: (140, 137)] {"changed_pixels":18570,"mae_rgb":11.6382169965053,"peak":33.9999979734421} save=0
+CONTROL tint_neutral region=[P: (337, 337), S: (66, 79)] {"changed_pixels":5097,"mae_rgb":21.1515788827985,"peak":77.9999953508377} save=0
+CONTROL light_off region=[P: (806, 379), S: (139, 94)] {"changed_pixels":13066,"mae_rgb":32.0693684306316,"peak":64.0000037848949} save=0
+CONTROL shadow_off region=[P: (582, 309), S: (210, 78)] {"changed_pixels":9298,"mae_rgb":6.24100593059018,"peak":81.000002771616} save=0
+CONTROL all_restored region=[P: (140, 90), S: (960, 545)] {"changed_pixels":0,"mae_rgb":0.0,"peak":0.0} save=0
+COMPLETE dangerous remains false
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== mobile ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward Mobile - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_CONDITIONS { "major": 4, "minor": 8, "patch": 0, "hex": 264192, "status": "stable", "build": "official", "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34", "timestamp": 0, "string": "4.8-stable (official)" } renderer=mobile driver=d3d12 GPU=NVIDIA GeForce RTX 2060 API=12_0 viewport=(1280.0, 720.0) MSAA=2 OS=Windows 10.0.19045
+ENV fog=0.00600000005215 sky_affect=0.0 ambient=0.28000000119209 tonemap=2 light=0.93999999761581
+DEFAULTS branch=ON dangerous=OFF markers=7
+BASELINE 0
+CONTROL depth_off region=[P: (510, 394), S: (205, 104)] {"changed_pixels":0,"mae_rgb":0.0,"peak":0.0} save=0
+CONTROL depth_restored region=[P: (510, 394), S: (205, 104)] {"changed_pixels":0,"mae_rgb":0.0,"peak":0.0} save=0
+CONTROL glow_off region=[P: (345, 198), S: (135, 130)] {"changed_pixels":17317,"mae_rgb":17.1598676708455,"peak":186.00000411272} save=0
+CONTROL ssao_off region=[P: (440, 216), S: (110, 100)] {"changed_pixels":0,"mae_rgb":0.0,"peak":0.0} save=0
+CONTROL decal_off region=[P: (365, 265), S: (90, 75)] {"changed_pixels":3696,"mae_rgb":7.23832129609806,"peak":122.000000327826} save=0
+CONTROL fog_off region=[P: (580, 155), S: (140, 137)] {"changed_pixels":17375,"mae_rgb":7.69815811342769,"peak":32.0000018924475} save=0
+CONTROL ambient_off region=[P: (580, 155), S: (140, 137)] {"changed_pixels":18280,"mae_rgb":12.4759295913056,"peak":36.9999977946281} save=0
+CONTROL tint_neutral region=[P: (337, 337), S: (66, 79)] {"changed_pixels":4899,"mae_rgb":21.7153176380658,"peak":78.9999952912331} save=0
+CONTROL light_off region=[P: (806, 379), S: (139, 94)] {"changed_pixels":13066,"mae_rgb":31.1753411727565,"peak":64.0000037848949} save=0
+CONTROL shadow_off region=[P: (582, 309), S: (210, 78)] {"changed_pixels":8007,"mae_rgb":6.26917004978264,"peak":77.0000030100346} save=0
+CONTROL all_restored region=[P: (140, 90), S: (960, 545)] {"changed_pixels":0,"mae_rgb":0.0,"peak":0.0} save=0
+COMPLETE dangerous remains false
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+WARNING: Screen-space ambient occlusion (SSAO) is only available when using the Forward+ or Compatibility renderers.
+   at: environment_set_ssao (servers/rendering/storage/environment_storage.cpp:700)
+   GDScript backtrace (most recent call first):
+       [0] _safe_set (res://scripts/main.gd:51)
+       [1] _build_environment (res://scripts/main.gd:118)
+       [2] _ready (res://scripts/main.gd:18)
+
+=== gl_compatibility ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 621.01 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_CONDITIONS { "major": 4, "minor": 8, "patch": 0, "hex": 264192, "status": "stable", "build": "official", "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34", "timestamp": 0, "string": "4.8-stable (official)" } renderer=gl_compatibility driver=opengl3 GPU=NVIDIA GeForce RTX 2060 API=3.3.0 NVIDIA 621.01 viewport=(1280.0, 720.0) MSAA=2 OS=Windows 10.0.19045
+ENV fog=0.00600000005215 sky_affect=0.0 ambient=0.28000000119209 tonemap=2 light=0.93999999761581
+DEFAULTS branch=ON dangerous=OFF markers=7
+BASELINE 0
+CONTROL depth_off region=[P: (510, 394), S: (205, 104)] {"changed_pixels":13501,"mae_rgb":27.7871471457393,"peak":189.000003933907} save=0
+DEPTH_OFF 0
+CONTROL depth_restored region=[P: (510, 394), S: (205, 104)] {"changed_pixels":0,"mae_rgb":0.0,"peak":0.0} save=0
+CONTROL glow_off region=[P: (345, 198), S: (135, 130)] {"changed_pixels":17108,"mae_rgb":13.7655840970236,"peak":233.000001311302} save=0
+CONTROL ssao_off region=[P: (440, 216), S: (110, 100)] {"changed_pixels":478,"mae_rgb":0.227303020439365,"peak":31.9999980926514} save=0
+CONTROL decal_off region=[P: (365, 265), S: (90, 75)] {"changed_pixels":3019,"mae_rgb":8.27535782219635,"peak":139.000006914139} save=0
+CONTROL fog_off region=[P: (580, 155), S: (140, 137)] {"changed_pixels":17022,"mae_rgb":9.70987142967031,"peak":37.0000015944242} save=0
+CONTROL ambient_off region=[P: (580, 155), S: (140, 137)] {"changed_pixels":17516,"mae_rgb":16.1927697084537,"peak":37.9999977350235} save=0
+CONTROL tint_neutral region=[P: (337, 337), S: (66, 79)] {"changed_pixels":4356,"mae_rgb":20.3043718293658,"peak":71.9999957084656} save=0
+CONTROL light_off region=[P: (806, 379), S: (139, 94)] {"changed_pixels":13066,"mae_rgb":41.0459465665616,"peak":112.000000923872} save=0
+CONTROL shadow_off region=[P: (582, 309), S: (210, 78)] {"changed_pixels":16215,"mae_rgb":38.1714481962128,"peak":75.999995470047} save=0
+CONTROL all_restored region=[P: (140, 90), S: (960, 545)] {"changed_pixels":0,"mae_rgb":0.0,"peak":0.0} save=0
+COMPLETE dangerous remains false
+WARNING: The Compatibility renderer does not support overriding the GPU with the --gpu-index command line argument. Falling back to the default GPU for OpenGL applications.
+   at: initialize (drivers/gles3/rasterizer_gles3.cpp:199)
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== resize ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+RESIZE requested=(1280, 720) window=(1280, 720) logical=(1280.0, 720.0) image=(1280, 720)
+RESIZE png=0
+RESIZE requested=(960, 540) window=(960, 540) logical=(1280.0, 720.0) image=(1280, 720)
+RESIZE png=0
+RESIZE requested=(1024, 768) window=(1024, 768) logical=(1280.0, 720.0) image=(1280, 720)
+RESIZE png=0
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== Approved gallery capture RGB hash matches ===
+standalone_forward_plus.png identicalRGB=True SHA256=8bd7ec3b3a7073b06b549ee383f37a057b87a1619ab170dcf2eb00eb972eafb5
+standalone_mobile.png identicalRGB=True SHA256=b21f8a0f5ffba18b5610497311bd09747fa5acd4acd430399b2287c80de75cdf
+standalone_compatibility.png identicalRGB=True SHA256=ae9e409791224731089080d982febdae22de5d36fd76fecc1a48b6f05e6453a4
+standalone_compatibility_depth_off.png identicalRGB=True SHA256=3a3af0a10f045247f58d30416e875f5f1a4bef09b2e484e173d1d213b3706352
+
+=== Fixed viewport resize PNG hashes ===
+resize_1024x768.png 0AA65B3109F2E97067B82C373F3DA3D6F4B9BD6F5D5949FCABD1A55BF84B45F7
+resize_1280x720.png 0AA65B3109F2E97067B82C373F3DA3D6F4B9BD6F5D5949FCABD1A55BF84B45F7
+resize_960x540.png 0AA65B3109F2E97067B82C373F3DA3D6F4B9BD6F5D5949FCABD1A55BF84B45F7
+
+=== Probe regression forward_plus-2x-false ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":1,"normals":false,"renderer":"forward_plus","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":1,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":1,"height":360,"max":0.0,"min":0.0,"nonfinite":0,"nonzero":0,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== Probe regression forward_plus-2x-true ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":1,"normals":false,"renderer":"forward_plus","resolve":true,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":1,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":63,"height":360,"max":0.0451736524701118,"min":0.0,"nonfinite":0,"nonzero":7866,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== Probe regression forward_plus-off ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":0,"normals":false,"renderer":"forward_plus","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":0,"callback_count":16,"depth_format":129,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":37,"height":360,"max":0.0452210307121277,"min":0.0,"nonfinite":0,"nonzero":7710,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== Probe regression mobile-2x-false ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward Mobile - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":1,"normals":false,"renderer":"mobile","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":1,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":1,"height":360,"max":0.0,"min":0.0,"nonfinite":0,"nonzero":0,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== Probe regression mobile-2x-true ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward Mobile - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":1,"normals":false,"renderer":"mobile","resolve":true,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":1,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":1,"height":360,"max":0.0,"min":0.0,"nonfinite":0,"nonzero":0,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+WARNING: Depth buffer resolve for rendering effect callback is not supported in the mobile renderer
+   at: _render_scene (servers/rendering/renderer_rd/forward_mobile/render_forward_mobile.cpp:943)
+
+=== Probe regression mobile-off ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward Mobile - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":0,"normals":false,"renderer":"mobile","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":0,"callback_count":16,"depth_format":129,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":37,"height":360,"max":0.0452210307121277,"min":0.0,"nonfinite":0,"nonzero":7710,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)

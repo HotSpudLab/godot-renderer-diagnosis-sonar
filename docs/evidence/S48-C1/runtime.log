@@ -1,0 +1,146 @@
+=== 4.8-f-off-false ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":0,"normals":false,"renderer":"forward_plus","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":0,"callback_count":16,"depth_format":129,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":37,"height":360,"max":0.0452210307121277,"min":0.0,"nonfinite":0,"nonzero":7710,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== 4.8-f-off-true ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":0,"normals":false,"renderer":"forward_plus","resolve":true,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":0,"callback_count":16,"depth_format":129,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":37,"height":360,"max":0.0452210307121277,"min":0.0,"nonfinite":0,"nonzero":7710,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== 4.8-f-2x-false ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":1,"normals":false,"renderer":"forward_plus","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":1,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":1,"height":360,"max":0.0,"min":0.0,"nonfinite":0,"nonzero":0,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== 4.8-f-2x-true ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":1,"normals":false,"renderer":"forward_plus","resolve":true,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":1,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":63,"height":360,"max":0.0451736524701118,"min":0.0,"nonfinite":0,"nonzero":7866,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== 4.8-m-off-false ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward Mobile - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":0,"normals":false,"renderer":"mobile","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":0,"callback_count":16,"depth_format":129,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":37,"height":360,"max":0.0452210307121277,"min":0.0,"nonfinite":0,"nonzero":7710,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== 4.8-m-off-true ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward Mobile - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":0,"normals":false,"renderer":"mobile","resolve":true,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":0,"callback_count":16,"depth_format":129,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":37,"height":360,"max":0.0452210307121277,"min":0.0,"nonfinite":0,"nonzero":7710,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== 4.8-m-2x-false ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward Mobile - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":1,"normals":false,"renderer":"mobile","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":1,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":1,"height":360,"max":0.0,"min":0.0,"nonfinite":0,"nonzero":0,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== 4.8-m-2x-true ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward Mobile - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":1,"normals":false,"renderer":"mobile","resolve":true,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":1,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":1,"height":360,"max":0.0,"min":0.0,"nonfinite":0,"nonzero":0,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+WARNING: Depth buffer resolve for rendering effect callback is not supported in the mobile renderer
+   at: _render_scene (servers/rendering/renderer_rd/forward_mobile/render_forward_mobile.cpp:943)
+
+=== 4.8-f-2x-false-opaque ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":1,"normals":false,"renderer":"forward_plus","resolve":false,"scene_png":0,"stage":1,"viewport":[640,360]},"result":{"actual_msaa":1,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":1,"height":360,"max":0.0,"min":0.0,"nonfinite":0,"nonzero":0,"rd_texture_is_valid":true,"sample_count":230400,"stage":1,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== 4.8-f-2x-true-opaque ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":1,"normals":false,"renderer":"forward_plus","resolve":true,"scene_png":0,"stage":1,"viewport":[640,360]},"result":{"actual_msaa":1,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":63,"height":360,"max":0.0451736524701118,"min":0.0,"nonfinite":0,"nonzero":7866,"rd_texture_is_valid":true,"sample_count":230400,"stage":1,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== 4.7.2-f-2x-false ===
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"ed1daf0bf001b61586d9930840f2f1394092c079","hex":263938,"major":4,"minor":7,"patch":2,"status":"stable","string":"4.7.2-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":1,"normals":false,"renderer":"forward_plus","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":1,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":63,"height":360,"max":0.0451736524701118,"min":0.0,"nonfinite":0,"nonzero":7866,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+
+=== 4.7.2-f-2x-true ===
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"ed1daf0bf001b61586d9930840f2f1394092c079","hex":263938,"major":4,"minor":7,"patch":2,"status":"stable","string":"4.7.2-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":1,"normals":false,"renderer":"forward_plus","resolve":true,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":1,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":63,"height":360,"max":0.0451736524701118,"min":0.0,"nonfinite":0,"nonzero":7866,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+
+=== 4.8-f-4x-false-no-normals ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":2,"normals":false,"renderer":"forward_plus","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":2,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":1,"height":360,"max":0.0,"min":0.0,"nonfinite":0,"nonzero":0,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== 4.8-f-4x-false-normals ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":2,"normals":true,"renderer":"forward_plus","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":2,"callback_count":16,"depth_format":99,"depth_png":0,"depth_samples":0,"depth_size":[640,360],"depth_valid":true,"dispatched":true,"grey_levels":84,"height":360,"max":0.0451736524701118,"min":0.0,"nonfinite":0,"nonzero":7939,"rd_texture_is_valid":true,"sample_count":230400,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== Invalid harness attempts: 4.8-f-off-false-initial ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":0,"normals":false,"renderer":"forward_plus","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":0,"callback_count":16,"depth_format":129,"depth_samples":0,"depth_size":[640,360],"depth_valid":false,"dispatched":false,"height":360,"readback_bytes":0,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+
+=== Invalid harness attempts: 4.8-f-off-false-initial-layer ===
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+D3D12 12_0 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 2060
+
+SONAR_DEPTH_PROBE {"conditions":{"api":"12_0","driver":"d3d12","godot":{"build":"official","hash":"6b1d9928daae3867beddb1110a99468b4b09cf34","hex":264192,"major":4,"minor":8,"patch":0,"status":"stable","string":"4.8-stable (official)","timestamp":0},"gpu":"NVIDIA GeForce RTX 2060","msaa":0,"normals":false,"renderer":"forward_plus","resolve":false,"scene_png":0,"stage":4,"viewport":[640,360]},"result":{"actual_msaa":0,"callback_count":16,"depth_format":129,"depth_samples":0,"depth_size":[640,360],"depth_valid":false,"dispatched":false,"height":360,"rd_texture_is_valid":true,"readback_bytes":0,"stage":4,"width":640}}
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2647)
+

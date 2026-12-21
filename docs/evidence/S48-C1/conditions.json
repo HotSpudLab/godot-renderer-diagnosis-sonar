@@ -1,0 +1,758 @@
+{
+  "4.8-f-off-false": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "hex": 264192,
+        "major": 4,
+        "minor": 8,
+        "patch": 0,
+        "status": "stable",
+        "string": "4.8-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 0,
+      "normals": false,
+      "renderer": "forward_plus",
+      "resolve": false,
+      "scene_png": 0,
+      "stage": 4,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 0,
+      "callback_count": 16,
+      "depth_format": 129,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 37,
+      "height": 360,
+      "max": 0.0452210307121277,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 7710,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 4,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "18bb4f8b3100b5bbe024c905457cd0136af4d24f67f64d14236df634ed98b9da",
+    "depth_png_sha256": "e1c86a0a1428e98daa12f16adb609d48786ec8780b6e14fd4d44410e378075b1"
+  },
+  "4.8-f-off-true": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "hex": 264192,
+        "major": 4,
+        "minor": 8,
+        "patch": 0,
+        "status": "stable",
+        "string": "4.8-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 0,
+      "normals": false,
+      "renderer": "forward_plus",
+      "resolve": true,
+      "scene_png": 0,
+      "stage": 4,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 0,
+      "callback_count": 16,
+      "depth_format": 129,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 37,
+      "height": 360,
+      "max": 0.0452210307121277,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 7710,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 4,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "18bb4f8b3100b5bbe024c905457cd0136af4d24f67f64d14236df634ed98b9da",
+    "depth_png_sha256": "e1c86a0a1428e98daa12f16adb609d48786ec8780b6e14fd4d44410e378075b1"
+  },
+  "4.8-f-2x-false": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "hex": 264192,
+        "major": 4,
+        "minor": 8,
+        "patch": 0,
+        "status": "stable",
+        "string": "4.8-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 1,
+      "normals": false,
+      "renderer": "forward_plus",
+      "resolve": false,
+      "scene_png": 0,
+      "stage": 4,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 1,
+      "callback_count": 16,
+      "depth_format": 99,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 1,
+      "height": 360,
+      "max": 0.0,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 0,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 4,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "4bfe795fcbf4d40d648240cf7765b275608bca66dc4a9002cd72c09e3f81f064",
+    "depth_png_sha256": "4b2cfa855ae27d03dc03c97c35d98fd87ce7c7b96bfaa461b29931cdfabd696a"
+  },
+  "4.8-f-2x-true": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "hex": 264192,
+        "major": 4,
+        "minor": 8,
+        "patch": 0,
+        "status": "stable",
+        "string": "4.8-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 1,
+      "normals": false,
+      "renderer": "forward_plus",
+      "resolve": true,
+      "scene_png": 0,
+      "stage": 4,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 1,
+      "callback_count": 16,
+      "depth_format": 99,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 63,
+      "height": 360,
+      "max": 0.0451736524701118,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 7866,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 4,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "4bfe795fcbf4d40d648240cf7765b275608bca66dc4a9002cd72c09e3f81f064",
+    "depth_png_sha256": "19c287fbc1ad8d539c2cb6a23ace53594084654c4484cc4441a191afd951b6a7"
+  },
+  "4.8-m-off-false": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "hex": 264192,
+        "major": 4,
+        "minor": 8,
+        "patch": 0,
+        "status": "stable",
+        "string": "4.8-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 0,
+      "normals": false,
+      "renderer": "mobile",
+      "resolve": false,
+      "scene_png": 0,
+      "stage": 4,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 0,
+      "callback_count": 16,
+      "depth_format": 129,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 37,
+      "height": 360,
+      "max": 0.0452210307121277,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 7710,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 4,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "07703dfecb7228cf6a68bc11dea87379eac9875e07da777b352b109b2809cfef",
+    "depth_png_sha256": "e1c86a0a1428e98daa12f16adb609d48786ec8780b6e14fd4d44410e378075b1"
+  },
+  "4.8-m-off-true": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "hex": 264192,
+        "major": 4,
+        "minor": 8,
+        "patch": 0,
+        "status": "stable",
+        "string": "4.8-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 0,
+      "normals": false,
+      "renderer": "mobile",
+      "resolve": true,
+      "scene_png": 0,
+      "stage": 4,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 0,
+      "callback_count": 16,
+      "depth_format": 129,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 37,
+      "height": 360,
+      "max": 0.0452210307121277,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 7710,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 4,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "07703dfecb7228cf6a68bc11dea87379eac9875e07da777b352b109b2809cfef",
+    "depth_png_sha256": "e1c86a0a1428e98daa12f16adb609d48786ec8780b6e14fd4d44410e378075b1"
+  },
+  "4.8-m-2x-false": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "hex": 264192,
+        "major": 4,
+        "minor": 8,
+        "patch": 0,
+        "status": "stable",
+        "string": "4.8-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 1,
+      "normals": false,
+      "renderer": "mobile",
+      "resolve": false,
+      "scene_png": 0,
+      "stage": 4,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 1,
+      "callback_count": 16,
+      "depth_format": 99,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 1,
+      "height": 360,
+      "max": 0.0,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 0,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 4,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "345b808ae5cce789094f1ec5f7a72351732f54f7ca989fc3cbf35411aa7a06f9",
+    "depth_png_sha256": "4b2cfa855ae27d03dc03c97c35d98fd87ce7c7b96bfaa461b29931cdfabd696a"
+  },
+  "4.8-m-2x-true": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "hex": 264192,
+        "major": 4,
+        "minor": 8,
+        "patch": 0,
+        "status": "stable",
+        "string": "4.8-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 1,
+      "normals": false,
+      "renderer": "mobile",
+      "resolve": true,
+      "scene_png": 0,
+      "stage": 4,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 1,
+      "callback_count": 16,
+      "depth_format": 99,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 1,
+      "height": 360,
+      "max": 0.0,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 0,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 4,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "345b808ae5cce789094f1ec5f7a72351732f54f7ca989fc3cbf35411aa7a06f9",
+    "depth_png_sha256": "4b2cfa855ae27d03dc03c97c35d98fd87ce7c7b96bfaa461b29931cdfabd696a"
+  },
+  "4.8-f-2x-false-opaque": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "hex": 264192,
+        "major": 4,
+        "minor": 8,
+        "patch": 0,
+        "status": "stable",
+        "string": "4.8-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 1,
+      "normals": false,
+      "renderer": "forward_plus",
+      "resolve": false,
+      "scene_png": 0,
+      "stage": 1,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 1,
+      "callback_count": 16,
+      "depth_format": 99,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 1,
+      "height": 360,
+      "max": 0.0,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 0,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 1,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "4bfe795fcbf4d40d648240cf7765b275608bca66dc4a9002cd72c09e3f81f064",
+    "depth_png_sha256": "4b2cfa855ae27d03dc03c97c35d98fd87ce7c7b96bfaa461b29931cdfabd696a"
+  },
+  "4.8-f-2x-true-opaque": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "hex": 264192,
+        "major": 4,
+        "minor": 8,
+        "patch": 0,
+        "status": "stable",
+        "string": "4.8-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 1,
+      "normals": false,
+      "renderer": "forward_plus",
+      "resolve": true,
+      "scene_png": 0,
+      "stage": 1,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 1,
+      "callback_count": 16,
+      "depth_format": 99,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 63,
+      "height": 360,
+      "max": 0.0451736524701118,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 7866,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 1,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "4bfe795fcbf4d40d648240cf7765b275608bca66dc4a9002cd72c09e3f81f064",
+    "depth_png_sha256": "19c287fbc1ad8d539c2cb6a23ace53594084654c4484cc4441a191afd951b6a7"
+  },
+  "4.7.2-f-2x-false": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+        "hex": 263938,
+        "major": 4,
+        "minor": 7,
+        "patch": 2,
+        "status": "stable",
+        "string": "4.7.2-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 1,
+      "normals": false,
+      "renderer": "forward_plus",
+      "resolve": false,
+      "scene_png": 0,
+      "stage": 4,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 1,
+      "callback_count": 16,
+      "depth_format": 99,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 63,
+      "height": 360,
+      "max": 0.0451736524701118,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 7866,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 4,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "2acc7fd5f63232d13c8773df7affb1780497c38f4558809d19e965997db4157e",
+    "depth_png_sha256": "19c287fbc1ad8d539c2cb6a23ace53594084654c4484cc4441a191afd951b6a7"
+  },
+  "4.7.2-f-2x-true": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+        "hex": 263938,
+        "major": 4,
+        "minor": 7,
+        "patch": 2,
+        "status": "stable",
+        "string": "4.7.2-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 1,
+      "normals": false,
+      "renderer": "forward_plus",
+      "resolve": true,
+      "scene_png": 0,
+      "stage": 4,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 1,
+      "callback_count": 16,
+      "depth_format": 99,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 63,
+      "height": 360,
+      "max": 0.0451736524701118,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 7866,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 4,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "2acc7fd5f63232d13c8773df7affb1780497c38f4558809d19e965997db4157e",
+    "depth_png_sha256": "19c287fbc1ad8d539c2cb6a23ace53594084654c4484cc4441a191afd951b6a7"
+  },
+  "4.8-f-4x-false-no-normals": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "hex": 264192,
+        "major": 4,
+        "minor": 8,
+        "patch": 0,
+        "status": "stable",
+        "string": "4.8-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 2,
+      "normals": false,
+      "renderer": "forward_plus",
+      "resolve": false,
+      "scene_png": 0,
+      "stage": 4,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 2,
+      "callback_count": 16,
+      "depth_format": 99,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 1,
+      "height": 360,
+      "max": 0.0,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 0,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 4,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "b51f19189a45fb6d9bfbdd0fec4c5e6a580684126445d768e9baf7cbb12e2b12",
+    "depth_png_sha256": "4b2cfa855ae27d03dc03c97c35d98fd87ce7c7b96bfaa461b29931cdfabd696a"
+  },
+  "4.8-f-4x-false-normals": {
+    "conditions": {
+      "api": "12_0",
+      "driver": "d3d12",
+      "godot": {
+        "build": "official",
+        "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "hex": 264192,
+        "major": 4,
+        "minor": 8,
+        "patch": 0,
+        "status": "stable",
+        "string": "4.8-stable (official)",
+        "timestamp": 0
+      },
+      "gpu": "NVIDIA GeForce RTX 2060",
+      "msaa": 2,
+      "normals": true,
+      "renderer": "forward_plus",
+      "resolve": false,
+      "scene_png": 0,
+      "stage": 4,
+      "viewport": [
+        640,
+        360
+      ]
+    },
+    "result": {
+      "actual_msaa": 2,
+      "callback_count": 16,
+      "depth_format": 99,
+      "depth_png": 0,
+      "depth_samples": 0,
+      "depth_size": [
+        640,
+        360
+      ],
+      "depth_valid": true,
+      "dispatched": true,
+      "grey_levels": 84,
+      "height": 360,
+      "max": 0.0451736524701118,
+      "min": 0.0,
+      "nonfinite": 0,
+      "nonzero": 7939,
+      "rd_texture_is_valid": true,
+      "sample_count": 230400,
+      "stage": 4,
+      "width": 640
+    },
+    "exit_code": 0,
+    "scene_png_sha256": "b51f19189a45fb6d9bfbdd0fec4c5e6a580684126445d768e9baf7cbb12e2b12",
+    "depth_png_sha256": "e40316ba4c94985273eeee76c882c0c1d983d81887ad16b115c3f3c4f9c3cecf"
+  }
+}
