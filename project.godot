@@ -1,5 +1,5 @@
 ; Engine configuration file.
-; Renderer Diagnosis Sonar 0.1.1 - Godot 4.8
+; Renderer Diagnosis Sonar 0.1.2 - Godot 4.8
 ; Switch renderer in the editor (top-right) and reopen the project to compare.
 
 config_version=5

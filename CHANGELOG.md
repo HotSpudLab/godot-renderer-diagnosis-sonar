@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Corrected the publisher attribution in the MIT copyright notice. Runtime behavior and diagnostic evidence are unchanged.
+
 ## 0.1.1
 
 - Redesigned the seven-station observation scene as a compact 3D platform with readable labels, a clearer renderer/driver display and stronger visual contrast.

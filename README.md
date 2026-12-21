@@ -1,6 +1,6 @@
 # Renderer Diagnosis Sonar
 
-Version 0.1.1. A free diagnostic checklist and small Godot 4.8 project for investigating visual differences when switching between Forward+, Mobile and Compatibility.
+Version 0.1.2. A free diagnostic checklist and small Godot 4.8 project for investigating visual differences when switching between Forward+, Mobile and Compatibility.
 
 ## Download and source
 
