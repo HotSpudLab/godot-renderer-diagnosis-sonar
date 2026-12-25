@@ -1,7 +1,7 @@
 extends Node
 ## Renderer Sonar for Godot 4.8. Register this file as an Autoload.
 const CAPTURE_KEY := KEY_F2
-const VERSION := "snapshot-preview-1"
+const VERSION := "0.2.0"
 const ICON := '<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><g transform="translate(19.799 6.665) rotate(8) scale(1.125)"><rect width="92" height="90" rx="15" fill="#102F42" stroke="#92F1D1" stroke-width="5.867"/><rect x="6.67" y="18" width="78.66" height="65.33" rx="10" fill="#FFFBEA"/><circle cx="15" cy="10" r="3.65" fill="#92F1D1"/><circle cx="28" cy="10" r="3.65" fill="#92F1D1"/><g transform="translate(46 50.66) scale(0.94)"><circle cx="0" cy="0" r="30" fill="#B28AFF"/><path fill="#4718AD" d="M-24 18Q16 31 24 -18A30 30 0 0 1 -24 18Z"/><circle cx="-11" cy="-12" r="6.3" fill="#fff"/><circle cx="20" cy="-10" r="1.5" fill="#4718AD"/><circle cx="14" cy="-4" r="1.5" fill="#4718AD"/><circle cx="20" cy="-2" r="2.5" fill="#4718AD"/><circle cx="13" cy="4" r="2.5" fill="#4718AD"/><circle cx="6" cy="10" r="2.6" fill="#4718AD"/><circle cx="-2" cy="14" r="2.8" fill="#4718AD"/><circle cx="-10" cy="15" r="2.7" fill="#4718AD"/><circle cx="-18" cy="15" r="1.7" fill="#4718AD"/><circle cx="-6" cy="8" r="1.25" fill="#4718AD"/><circle cx="3" cy="4" r="1.3" fill="#4718AD"/><circle cx="8" cy="-2" r="1.2" fill="#4718AD"/></g></g></svg>'
 
 # Only read reviewed engine properties. Never enumerate a project's script variables.
