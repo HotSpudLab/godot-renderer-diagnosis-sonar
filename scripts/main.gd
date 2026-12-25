@@ -1,5 +1,5 @@
 extends Node3D
-## Renderer Diagnosis Sonar - observation scene.
+## Renderer Sonar - observation scene.
 ## Stations 1-7 are built in code from primitives only (no external assets).
 ## This scene does not diagnose or fix anything automatically.
 ## Switch the renderer in the editor (top-right) and reopen the project
@@ -339,7 +339,7 @@ func _build_ui() -> void:
 	info.position = Vector2(24, 12)
 	info.add_theme_font_size_override("font_size", 20)
 	info.add_theme_color_override("font_color", Color(0.94, 0.97, 0.95))
-	info.text = "Renderer Diagnosis Sonar    |    %s / %s    |    Godot %s\nSwitch renderer in the editor and reopen to compare." % [
+	info.text = "Renderer Sonar    |    %s / %s    |    Godot %s\nSwitch renderer in the editor and reopen to compare." % [
 		RenderingServer.get_current_rendering_method(),
 		RenderingServer.get_current_rendering_driver_name(),
 		Engine.get_version_info().string,

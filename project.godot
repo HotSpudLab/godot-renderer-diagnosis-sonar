@@ -1,13 +1,13 @@
 ; Engine configuration file.
-; Renderer Diagnosis Sonar 0.1.2 - Godot 4.8
+; Renderer Sonar - Godot 4.8
 ; Switch renderer in the editor (top-right) and reopen the project to compare.
 
 config_version=5
 
 [application]
 
-config/name="Renderer Diagnosis Sonar"
-config/description="Scene looks different in Compatibility / Mobile renderer? A checklist and observation sample for Godot 4.8."
+config/name="Renderer Sonar"
+config/description="Explore seven rendering topics in the sample scene. To capture your own game with F2, follow the Renderer Sonar setup guide in docs/snapshot.md."
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
