@@ -1,4 +1,6 @@
-# レンダラー診断ソナー
+# レンダラーソナー 3Dサンプル用チェックリスト
+
+リポジトリのサンプルを使って描画の違いを調べるための参考資料です。自分のゲームでF2撮影を使う場合は[導入手順](snapshot.md)をご覧ください。
 
 Godotでレンダラーを変えたら、3Dシーンの見た目が変わってしまったときの原因を切り分けるためのチェックリストです。
 前提バージョン：Godot 4.8。バージョンが違う場合は、機能の有無が変わっていることがあります。機能一覧は公式資料による項目も含み、個別実測と未検証項目は[検証概要](verification_log.md)に記載しています。
@@ -49,7 +51,7 @@ Godotでレンダラーを変えたら、3Dシーンの見た目が変わって�
 
 ## 反応の送り先
 
-再現した診断項目や観測結果は [GitHub Issues](https://github.com/HotSpudLab/godot-renderer-diagnosis-sonar/issues) へお知らせください。配布先は [Godot Asset Store](https://store.godotengine.org/asset/hotspudlab/renderer-diagnosis-sonar/) です。
+サンプルの観測結果を報告する場合は、このリポジトリのIssuesに再現した項目を添えてください。
 
 ## 返信の型
 

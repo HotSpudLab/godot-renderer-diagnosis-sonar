@@ -1,4 +1,6 @@
-# Renderer Diagnosis Sonar - English summary
+# Renderer Sonar 3D sample checklist
+
+Use this checklist with the repository's sample scene. To capture your own game with F2, see the [snapshot guide](snapshot.md).
 
 For Godot 4.8. Compare the same scene, same camera, same resolution across renderers, one item at a time. Record whether your project was newly created in 4.8 or migrated, because some defaults differ (for example multi-bounce AO).
 
@@ -41,7 +43,7 @@ Scope: editor visual differences only. Performance, export, consoles and real-de
 
 ## Reporting back
 
-Share diagnostic observations in [GitHub Issues](https://github.com/HotSpudLab/godot-renderer-diagnosis-sonar/issues).
+Share observations from the sample in this repository's Issues.
 
 - Renderer pair (e.g. Forward+ -> Compatibility)
 - Godot version (newly created or migrated, if known)

@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Renamed Renderer Diagnosis Sonar to Renderer Sonar. Godot now uses the new project name for its default user-data folder. Earlier outputs remain in the old folder.
+- Added the manual F2 snapshot preview for editor-launched development runs. Each capture stores a PNG, Markdown overview and full JSON observations together.
+- Added explicit limits to the snapshot overview and guide. Sampled settings do not establish renderer support or effect application, and light counts do not establish image contribution.
+
 ## 0.1.2
 
 - Corrected the publisher attribution in the MIT copyright notice. Runtime behavior and diagnostic evidence are unchanged.
